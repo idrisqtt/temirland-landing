@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root=process.cwd();
 const dist=path.join(root,'dist');
-const domain='https://truebusiness.vercel.app';
+const domain='https://www.truebusiness.online';
 const phone='+7 775 933 13 01';
 const phoneHref='77759331301';
 const image='assets/base-pipes.jpg';

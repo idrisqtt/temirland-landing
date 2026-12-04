@@ -10,4 +10,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://truebusiness.vercel.app/sitemap.xml
+Sitemap: https://www.truebusiness.online/sitemap.xml
