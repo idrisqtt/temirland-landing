@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-12-13T12:42:41.316Z",
+  "base": "http://127.0.0.1:4173",
+  "passed": true,
+  "results": [
+    {
+      "slug": "/",
+      "width": 390,
+      "status": 200,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "rows": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-elektrosvarnye-almaty",
+      "width": 390,
+      "status": 200,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "rows": 74,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-besshovnye-almaty",
+      "width": 390,
+      "status": 200,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "rows": 29,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-ocinkovannye-almaty",
+      "width": 390,
+      "status": 200,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "rows": 9,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-bolshogo-diametra",
+      "width": 390,
+      "status": 200,
+      "scrollWidth": 390,
+      "brokenImages": [],
+      "rows": 80,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "/",
+      "width": 1440,
+      "status": 200,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "rows": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-elektrosvarnye-almaty",
+      "width": 1440,
+      "status": 200,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "rows": 74,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-besshovnye-almaty",
+      "width": 1440,
+      "status": 200,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "rows": 29,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-ocinkovannye-almaty",
+      "width": 1440,
+      "status": 200,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "rows": 9,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "slug": "truby-bolshogo-diametra",
+      "width": 1440,
+      "status": 200,
+      "scrollWidth": 1440,
+      "brokenImages": [],
+      "rows": 80,
+      "errors": [],
+      "passed": true
+    }
+  ]
+}
