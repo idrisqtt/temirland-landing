@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "errors": [],
+  "results": [
+    {
+      "width": 1440,
+      "route": "index",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    },
+    {
+      "width": 1440,
+      "route": "kontakty",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    },
+    {
+      "width": 1440,
+      "route": "o-kompanii",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    },
+    {
+      "width": 390,
+      "route": "index",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    },
+    {
+      "width": 390,
+      "route": "kontakty",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    },
+    {
+      "width": 390,
+      "route": "o-kompanii",
+      "overflow": false,
+      "h1": 1,
+      "locations": 3,
+      "mapLinks": [
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555410",
+          "text": "Офис в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://2gis.kz/almaty/firm/70000001113555251",
+          "text": "Склад в 2ГИС",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/133268116722/",
+          "text": "Склад в Яндекс Картах",
+          "rel": "noopener"
+        },
+        {
+          "href": "https://yandex.kz/maps/org/true_business/118712250399/",
+          "text": "Склад на Бережинского в Яндекс Картах",
+          "rel": "noopener"
+        }
+      ],
+      "schemaLocations": 3
+    }
+  ]
+}

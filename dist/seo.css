@@ -4,3 +4,5 @@
 .brand{display:inline-flex;align-items:center;gap:10px;letter-spacing:-.04em;line-height:1.2}.brand-mark{display:block;width:44px;height:44px;object-fit:contain;flex-shrink:0}.brand-footer{margin-bottom:16px}.brand-footer .brand-mark{filter:brightness(0) invert(1)}@media(max-width:800px){.brand-mark{width:36px;height:36px}}
 
 html{scroll-padding-top:24px}.price-intro{font-size:16px;line-height:1.6}.price-intro strong{color:var(--blue);white-space:nowrap}tr[id]{scroll-margin-top:24px}tr:target{background:var(--teal-light)}
+
+.locations-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:36px}.locations-grid article{scroll-margin-top:24px;min-width:0}.locations-grid h3{font-size:22px;line-height:1.3;margin:0 0 16px}.locations-grid p{font-size:16px}.location-map-links{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:18px}.location-map-links a{font-size:15px;font-weight:700}@media(max-width:800px){.locations-grid{grid-template-columns:1fr;gap:36px}}
