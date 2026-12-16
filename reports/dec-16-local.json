@@ -1,0 +1,68 @@
+{
+  "checked_at": "2026-12-16T14:36:28.860812+00:00",
+  "mode": "local",
+  "passed": true,
+  "pages": [
+    {
+      "url": "https://www.truebusiness.online/",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/truby-elektrosvarnye-almaty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/truby-besshovnye-almaty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/truby-ocinkovannye-almaty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/truby-bolshogo-diametra",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/rezka-trub-almaty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/vus-izolyaciya",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/dostavka-trub-almaty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/kontakty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/o-kompanii",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/sertifikaty-i-gosty",
+      "status": 200,
+      "errors": []
+    },
+    {
+      "url": "https://www.truebusiness.online/kak-zakazat-truby",
+      "status": 200,
+      "errors": []
+    }
+  ],
+  "additional": []
+}

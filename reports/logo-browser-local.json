@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "width": 1440,
+      "route": "index.html",
+      "title": "Стальные трубы в Алматы — купить, размеры и цены | truebusiness",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "loaded": true,
+          "width": 108.28125,
+          "height": 108.28125
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "o-kompanii.html",
+      "title": "О компании truebusiness — стальные трубы в Алматы",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "loaded": true,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "index.html",
+      "title": "Стальные трубы в Алматы — купить, размеры и цены | truebusiness",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        },
+        {
+          "loaded": true,
+          "width": 35.875,
+          "height": 35.875
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    },
+    {
+      "width": 390,
+      "route": "o-kompanii.html",
+      "title": "О компании truebusiness — стальные трубы в Алматы",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        },
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    },
+    {
+      "width": 320,
+      "route": "index.html",
+      "title": "Стальные трубы в Алматы — купить, размеры и цены | truebusiness",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        },
+        {
+          "loaded": true,
+          "width": 29.4375,
+          "height": 29.4375
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    },
+    {
+      "width": 320,
+      "route": "o-kompanii.html",
+      "title": "О компании truebusiness — стальные трубы в Алматы",
+      "overflow": false,
+      "marks": [
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        },
+        {
+          "loaded": true,
+          "width": 36,
+          "height": 36
+        }
+      ],
+      "icons": [
+        "/assets/favicon-tb.ico",
+        "/assets/favicon-tb-32.png",
+        "/assets/favicon-tb-192.png",
+        "/assets/apple-touch-icon-tb.png"
+      ]
+    }
+  ]
+}

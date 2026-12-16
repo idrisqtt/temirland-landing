@@ -1,0 +1,127 @@
+{
+  "passed": true,
+  "errors": [],
+  "staticPricesWithoutJavaScript": true,
+  "results": [
+    {
+      "width": 1440,
+      "route": "index",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 0,
+      "homePrices": 4,
+      "priceAnchor": false
+    },
+    {
+      "width": 1440,
+      "route": "truby-elektrosvarnye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 74,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 1440,
+      "route": "truby-besshovnye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 29,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 1440,
+      "route": "truby-ocinkovannye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 9,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 1440,
+      "route": "truby-bolshogo-diametra",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 80,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 1440,
+      "route": "kak-zakazat-truby",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 0,
+      "homePrices": 0,
+      "priceAnchor": false
+    },
+    {
+      "width": 390,
+      "route": "index",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 0,
+      "homePrices": 4,
+      "priceAnchor": false
+    },
+    {
+      "width": 390,
+      "route": "truby-elektrosvarnye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 74,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 390,
+      "route": "truby-besshovnye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 29,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 390,
+      "route": "truby-ocinkovannye-almaty",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 9,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 390,
+      "route": "truby-bolshogo-diametra",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 80,
+      "homePrices": 0,
+      "priceAnchor": true
+    },
+    {
+      "width": 390,
+      "route": "kak-zakazat-truby",
+      "h1": 1,
+      "overflow": false,
+      "missingImages": [],
+      "priceRows": 0,
+      "homePrices": 0,
+      "priceAnchor": false
+    }
+  ]
+}
